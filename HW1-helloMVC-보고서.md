@@ -34,7 +34,7 @@
 * 회원가입이 성공적으로 잘 수행되면 본인이 가입 시 입력한 정보들을 확인하며 회원가입이 정상 처리됨을 알리는 페이지입니다.
 * customer 속성의 값 정보들은 Expression language로 출력하여 보여줍니다.
 * 확인 후 메인페이지로 돌아갈 수 있도록 하단에 go to home page 링크를 추가하였습니다.
-![success](https://user-images.githubusercontent.com/57996603/94365363-44794b80-010b-11eb-8d06-c98eb94604b0.jpg)
+![resuccess](https://user-images.githubusercontent.com/57996603/94365448-134d4b00-010c-11eb-8c90-b76d0bac0d38.jpg)
 
 
 ***
