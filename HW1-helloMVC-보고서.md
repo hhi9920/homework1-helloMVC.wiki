@@ -30,6 +30,12 @@
 * customer 속성의 값 정보들은 Expression language로 출력하여 보여줍니다.
 * 확인 후 메인페이지로 돌아갈 수 있도록 하단에 go to home page 링크를 추가하였습니다.
 
+
+***
+
+#회원가입을 성공한 후 LoginForm을 통해 정상적으로 Id와 Password 입력 시 로그인이 성공됨을 알 수 있습니다.
+![login](https://user-images.githubusercontent.com/57996603/94365360-40e5c480-010b-11eb-9f86-7f890e9d0dc3.jpg)
+
  
 
 
